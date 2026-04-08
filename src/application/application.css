@@ -1,0 +1,119 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+.mainFxmlClass{
+	-fx-background-color: #230529;
+}
+
+.pane{
+	-fx-border-color: #fff;
+	-fx-border-radius: 20px;
+}
+
+.textinput {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    
+    -fx-text-fill: white;         
+    -fx-prompt-text-fill: #D3D3D3; 
+   
+    -fx-padding: 0 5 0 5; 
+}
+
+.maintasks{
+	
+}
+
+.tasks{
+
+}
+
+.tasks-background{
+	-fx-border-color: #fff;
+	-fx-border-radius: 10px;
+	-fx-background-color: #A491A8;
+}
+
+.button{
+	-fx-border-color: transparent;
+	-fx-border-width: 0;
+	-fx-background-radius: 0;
+	-fx-background-color: transparent;
+}
+
+.button:hover, .button:focused {
+    -fx-background-color: transparent; 
+    -fx-background-insets: 0;
+    -fx-border-color: transparent; 
+}
+
+.task-bar {
+    -fx-background-color: #A491A8; 
+    -fx-background-radius: 100; 
+    -fx-border-color: #FFFFFF; 
+    -fx-border-radius: 100; 
+    -fx-border-width: 1.0;
+}
+
+.text-field {
+    -fx-background-color: transparent, transparent, transparent;
+    -fx-background-insets: 0, 0, 0;
+    -fx-background-radius: 0;
+    
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #D3D3D3;
+}
+
+.text-field:focused {
+    -fx-background-color: transparent, transparent, transparent;
+}
+
+.task-completion{
+	-fx-background-radius: 100; 
+	-fx-border-radius: 100;
+	-fx-background-color: #A491A8;
+	-fx-border-color: #fff;
+	
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical,
+.scroll-pane .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+
+.scroll-pane .scroll-bar .increment-button,
+.scroll-pane .scroll-bar .decrement-button {
+    -fx-background-color: null;
+    -fx-background-radius: 0;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-shape: null;       
+    -fx-pref-height: 0;    
+    -fx-pref-width: 0;     
+}
+
+.scroll-pane .scroll-bar .increment-arrow,
+.scroll-pane .scroll-bar .decrement-arrow {
+    -fx-shape: null;
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
